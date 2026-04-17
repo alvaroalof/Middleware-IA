@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "estado": {
+      "type": "string",
+      "enum": ["EXITOSO", "ERROR_VALIDACION", "ERROR_INTERNO"]
+    },
+    "id_transaccion": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "detalles": {
+      "type": "object",
+      "properties": {
+        "mensaje": {
+          "type": "string"
+        },
+        "error": {
+          "type": "string"
+        },
+        "datos_adicionales": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "required": ["estado", "id_transaccion"]
+}

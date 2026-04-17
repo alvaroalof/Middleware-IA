@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(mkdir schemas)",
+      "Exec(python)",
+      "Exec(pip install)",
+      "Exec(tree)",
+      "Exec(dir)",
+      "Exec(find)",
+      "Exec(rm)"
+    ]
+  }
+}
